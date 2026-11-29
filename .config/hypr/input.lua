@@ -57,5 +57,5 @@
 -- hl.gesture({ fingers = 3, direction = "left", action = function() hl.dispatch(hl.dsp.focus({ direction = "l" })) end })
 -- hl.gesture({ fingers = 3, direction = "right", action = function() hl.dispatch(hl.dsp.focus({ direction = "r" })) end })
 
--- Never move the pointer for me (workspace switches, focus keys)
-hl.config({ cursor = { no_warps = true, warp_on_change_workspace = 0 } })
+-- Never move the pointer for me, and keep it visible while typing
+hl.config({ cursor = { no_warps = true, warp_on_change_workspace = 0, hide_on_key_press = false } })
