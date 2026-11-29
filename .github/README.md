@@ -1,5 +1,7 @@
 # dotfiles-omarchy
 
+![Desktop with Neovim in herdr, fastfetch and btop, Jade Horse theme](showcase.png)
+
 My Omarchy setup, managed with [yadm](https://yadm.io). Only files that differ
 from Omarchy's defaults are tracked.
 
