@@ -49,6 +49,7 @@ from Omarchy's defaults are tracked.
 | `.config/herdr/config.toml` | `ctrl+t` prefix, tmux-style keys |
 | `.config/nvim/` | Keymaps, options, Oil and bufferline on top of LazyVim |
 | `.config/hypr/bindings.lua` | Mac-style tiling on Alt |
+| `.config/hypr/input.lua` | Pointer stays visible and never warps |
 | `.config/hypr/monitors.lua` | Monitor mode |
 
 ## Keys
