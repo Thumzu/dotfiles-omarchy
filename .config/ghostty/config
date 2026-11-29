@@ -4,7 +4,11 @@ config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"
 # Font
 font-family = "JetBrainsMono Nerd Font"
 font-style = Regular
-font-size = 9
+font-size = 11
+adjust-cell-height = 20%
+
+# Hide the pointer over Ghostty while typing, until the mouse moves
+mouse-hide-while-typing = true
 
 # Window
 window-theme = ghostty
