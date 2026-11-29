@@ -40,6 +40,9 @@ alias vim='nvim'
 alias eZ='nvim ~/.zshrc'
 alias Z='source ~/.zshrc'
 
+# Yazi
+alias y='yazi'
+
 # Eza
 alias l='eza -al --group-directories-first --icons=auto'
 alias la='eza -a --group-directories-first --icons=auto'
