@@ -9,7 +9,7 @@ from Omarchy's defaults are tracked.
 
 1. Install the packages:
 
-       omarchy pkg add ghostty omarchy-zsh yadm
+       omarchy pkg add ghostty omarchy-zsh yadm yazi
 
    Do **not** run `omarchy-setup-zsh`. It replaces `.bashrc`, and Ghostty and
    herdr already start zsh from their own configs.
@@ -36,6 +36,10 @@ from Omarchy's defaults are tracked.
 
 6. Log out and back in. Open Neovim once so plugins install.
 
+7. Set the theme (it is not tracked here):
+
+       omarchy theme set "Jade Horse"
+
 ## Check on new hardware
 
 - `.config/hypr/monitors.lua` sets `DP-3` to 3840x2160 at 160Hz. Run
@@ -45,8 +49,8 @@ from Omarchy's defaults are tracked.
 
 | Path | Contents |
 |---|---|
-| `.zshrc` | Omarchy zsh setup, aliases, vi mode |
-| `.config/ghostty/config` | Omarchy's config, starting zsh |
+| `.zshrc` | Omarchy zsh setup, aliases (`y` opens yazi), vi mode |
+| `.config/ghostty/config` | Omarchy's config, starting zsh, size 13 font, pointer hidden while typing |
 | `.config/xdg-terminals.list` | Ghostty as the default terminal |
 | `.config/herdr/config.toml` | `ctrl+t` prefix, tmux-style keys |
 | `.config/nvim/` | Keymaps, options, Oil and bufferline on top of LazyVim |
