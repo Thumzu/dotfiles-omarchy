@@ -59,3 +59,7 @@
 
 -- Never move the pointer for me, and keep it visible while typing
 hl.config({ cursor = { no_warps = true, warp_on_change_workspace = 0, hide_on_key_press = false } })
+
+
+-- Mouse acceleration off, default speed.
+hl.config({ input = { sensitivity = 0, accel_profile = "flat" } })
