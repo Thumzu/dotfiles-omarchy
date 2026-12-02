@@ -40,6 +40,9 @@ from Omarchy's defaults are tracked.
 
        omarchy theme set "Jade Horse"
 
+   This also generates the fzf colors, so run it even if the theme already
+   looks right.
+
 ## Check on new hardware
 
 - `.config/hypr/monitors.lua` sets `DP-3` to 3840x2160 at 160Hz. Run
@@ -49,10 +52,12 @@ from Omarchy's defaults are tracked.
 
 | Path | Contents |
 |---|---|
-| `.zshrc` | Omarchy zsh setup, aliases (`y` opens yazi), vi mode |
+| `.zshrc` | Omarchy zsh setup, aliases (`y` opens yazi), vi mode, fzf theme colors |
 | `.config/ghostty/config` | Omarchy's config, starting zsh, size 13 font, pointer hidden while typing |
 | `.config/xdg-terminals.list` | Ghostty as the default terminal |
 | `.config/herdr/config.toml` | `ctrl+t` prefix, tmux-style keys |
+| `.local/bin/herdr-sessionizer` | Pick a project with fzf and jump to its herdr workspace, creating it if needed |
+| `.config/omarchy/themed/fzf.conf.tpl` | fzf colors that follow the Omarchy theme |
 | `.config/nvim/` | Keymaps, options, Oil and bufferline on top of LazyVim |
 | `.config/hypr/bindings.lua` | Mac-style tiling on Alt |
 | `.config/hypr/input.lua` | Mouse acceleration off (default speed), pointer stays visible and never warps |
@@ -69,6 +74,25 @@ Windows key = Command, Alt key = Option.
 | `Alt+1..9` | Switch workspace (add `Shift` to move the window) |
 | `Alt+Tab` | Previous workspace |
 | `Alt+/` | Toggle split |
+
+### Herdr
+
+The prefix is `ctrl+t`. A herdr workspace is what a tmux session was.
+
+| Keys | Action |
+|---|---|
+| `prefix+g` | Sessionizer: pick a project, jump to or create its workspace |
+| `prefix+s` | Searchable list of everything, grouped by workspace (`/` searches) |
+| `prefix+w` | Sidebar navigation |
+| `Alt+Up/Down` | Previous / next workspace |
+| `Alt+Left/Right` | Previous / next tab |
+| `prefix+c` | New tab |
+| `prefix+1..9` | Switch tab |
+| `prefix+shift+c` | New workspace |
+| `prefix+?` | All keybindings |
+
+The sessionizer lists the folders in `~/dev` (or `$DEV_DIR`), plus `~/dev`
+itself and `~/.config`.
 
 ## Day to day
 
