@@ -51,6 +51,12 @@ alias la='eza -a --group-directories-first --icons=auto'
 ce() { local f; f=$(yadm list -a | sed "s|^|$HOME/|" | fzf) && $EDITOR "$f"; }
 cce() { local f; f=$(fd . ~/.config --type f --type symlink --follow -H -d 2 | fzf) && $EDITOR "$f"; }
 
+# fzf colors follow the Omarchy theme (.config/omarchy/themed/fzf.conf.tpl).
+# fzf reads the file on every run, and fails if it is set but missing.
+fzf_theme=~/.local/state/omarchy/current/theme/fzf.conf
+[[ -r $fzf_theme ]] && export FZF_DEFAULT_OPTS_FILE=$fzf_theme
+unset fzf_theme
+
 # Vi mode. Switching keymap drops earlier bindings, so restore them.
 bindkey -v
 KEYTIMEOUT=1
