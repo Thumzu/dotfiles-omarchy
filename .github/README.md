@@ -58,7 +58,7 @@ from Omarchy's defaults are tracked.
 | `.config/herdr/config.toml` | `ctrl+t` prefix, tmux-style keys |
 | `.local/bin/herdr-sessionizer` | Pick a project with fzf and jump to its herdr workspace, creating it if needed |
 | `.config/omarchy/themed/fzf.conf.tpl` | fzf colors that follow the Omarchy theme |
-| `.config/nvim/` | Keymaps, options, Oil and bufferline on top of LazyVim |
+| `.config/nvim/` | Keymaps, options, Oil and bufferline on top of LazyVim, with noice, notifications, flash, neo-tree and other extras turned off |
 | `.config/hypr/bindings.lua` | Mac-style tiling on Alt |
 | `.config/hypr/input.lua` | Mouse acceleration off (default speed), pointer stays visible and never warps |
 | `.config/hypr/monitors.lua` | Monitor mode |

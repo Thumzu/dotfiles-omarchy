@@ -1,4 +1,4 @@
--- Oil as the file explorer. Neo-tree stays on <leader>E and <leader>fe.
+-- Oil as the file explorer
 return {
   {
     "stevearc/oil.nvim",
@@ -15,10 +15,5 @@ return {
       { "-", "<cmd>Oil --float<cr>", desc = "Open parent directory" },
       { "<leader>e", "<cmd>vsplit +Oil<cr>", desc = "Explorer (Oil split)" },
     },
-  },
-  {
-    "nvim-neo-tree/neo-tree.nvim",
-    keys = { { "<leader>e", false } },
-    opts = { filesystem = { hijack_netrw_behavior = "disabled" } },
   },
 }

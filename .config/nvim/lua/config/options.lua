@@ -16,6 +16,7 @@ vim.opt.smartindent = true
 
 -- Interface
 vim.opt.cursorlineopt = "number"
+vim.opt.list = false -- no markers for trailing spaces and tabs
 vim.opt.mousemoveevent = true
 vim.opt.pumheight = 12
 vim.opt.title = false
