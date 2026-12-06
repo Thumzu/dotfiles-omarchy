@@ -1,0 +1,6 @@
+[Unit]
+Description=Update night light times for today's sunrise and sunset
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/nightlight-schedule

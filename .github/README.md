@@ -54,6 +54,16 @@ from Omarchy's defaults are tracked.
    Expect `timeout: 5` and `quiet: no`, then reboot. Run this again if the menu
    disappears later, for example after `omarchy refresh limine`.
 
+9. Set the time zone, which yadm does not track. The night light schedule follows
+   it, and `Europe/London` handles the summer clock change:
+
+       sudo timedatectl set-timezone Europe/London
+
+10. Turn on the daily night light update, then reboot:
+
+       systemctl --user daemon-reload
+       systemctl --user enable nightlight-schedule.timer
+
 ## Check on new hardware
 
 - `.config/hypr/monitors.lua` sets `DP-3` to 3840x2160 at 160Hz. Run
@@ -74,6 +84,9 @@ from Omarchy's defaults are tracked.
 | `.config/hypr/bindings.lua` | Mac-style tiling on Alt |
 | `.config/hypr/input.lua` | Mouse acceleration off (default speed), pointer stays visible and never warps |
 | `.config/hypr/monitors.lua` | Monitor mode |
+| `.local/bin/nightlight-schedule` | Night light (4000K) from sunset to sunrise in London. Writes `hyprsunset.conf` |
+| `.config/systemd/user/nightlight-schedule.*` | Updates those times daily |
+| `.config/hypr/autostart.lua` | Updates them and starts night light at login |
 
 ## Keys
 
