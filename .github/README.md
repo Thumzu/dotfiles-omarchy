@@ -43,6 +43,17 @@ from Omarchy's defaults are tracked.
    This also generates the fzf colors, so run it even if the theme already
    looks right.
 
+8. Show the boot menu. Omarchy defaults to `timeout: 1` and `quiet: yes`, which
+   leaves a black screen until a key is pressed. `/boot/limine.conf` is outside
+   the home folder, so yadm does not track it:
+
+       sudo cp /boot/limine.conf /boot/limine.conf.bak
+       sudo sed -i -E 's/^quiet:.*/quiet: no/; s/^timeout:.*/timeout: 5/' /boot/limine.conf
+       sudo grep -E '^(timeout|quiet):' /boot/limine.conf
+
+   Expect `timeout: 5` and `quiet: no`, then reboot. Run this again if the menu
+   disappears later, for example after `omarchy refresh limine`.
+
 ## Check on new hardware
 
 - `.config/hypr/monitors.lua` sets `DP-3` to 3840x2160 at 160Hz. Run
