@@ -46,3 +46,7 @@ end
 
 o.bind("ALT + TAB", "Former workspace", hl.dsp.focus({ workspace = "previous_per_monitor" }))
 o.bind("ALT + SLASH", "Toggle window split", hl.dsp.layout("togglesplit"))
+
+-- Mac-style screenshot (code:13 is the number row 4). Moving a window to
+-- workspace 4 stays on ALT + SHIFT + 4.
+o.rebind("SUPER + SHIFT + code:13", "Screenshot", "omarchy-capture-screenshot")
