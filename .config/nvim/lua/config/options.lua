@@ -22,3 +22,6 @@ vim.opt.pumheight = 12
 vim.opt.title = false
 
 vim.opt.spelllang = "en_gb"
+
+-- Time allowed between the keys of a mapping such as gcc (LazyVim uses 300ms)
+vim.opt.timeoutlen = 1000
