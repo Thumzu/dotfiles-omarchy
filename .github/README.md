@@ -87,6 +87,7 @@ from Omarchy's defaults are tracked.
 | `.local/bin/nightlight-schedule` | Night light (4000K) from sunset to sunrise in London. Writes `hyprsunset.conf` |
 | `.config/systemd/user/nightlight-schedule.*` | Updates those times daily |
 | `.config/hypr/autostart.lua` | Updates them and starts night light at login |
+| `.claude/settings.json` | Claude Code settings and status line |
 
 ## Keys
 
