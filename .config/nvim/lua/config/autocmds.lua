@@ -13,3 +13,11 @@ vim.api.nvim_create_autocmd({ "FileType", "BufEnter" }, {
     vim.opt_local.formatoptions:remove({ "c", "r", "o" })
   end,
 })
+
+-- LazyVim turns spellcheck on for markdown and text; keep it off like the Mac setup
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = { "markdown", "text", "gitcommit" },
+  callback = function()
+    vim.opt_local.spell = false
+  end,
+})

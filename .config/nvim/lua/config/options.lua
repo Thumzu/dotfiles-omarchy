@@ -25,3 +25,6 @@ vim.opt.spelllang = "en_gb"
 
 -- Time allowed between the keys of a mapping such as gcc (LazyVim uses 300ms)
 vim.opt.timeoutlen = 1000
+
+-- Show markup as written, e.g. quotes in JSON (LazyVim hides it with conceallevel=2). render-markdown sets its own in markdown buffers
+vim.opt.conceallevel = 0
