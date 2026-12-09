@@ -80,8 +80,8 @@ from Omarchy's defaults are tracked.
 | `.config/herdr/config.toml` | `ctrl+t` prefix, tmux-style keys |
 | `.local/bin/herdr-sessionizer` | Pick a project with fzf and jump to its herdr workspace, creating it if needed |
 | `.config/omarchy/themed/fzf.conf.tpl` | fzf colors that follow the Omarchy theme |
-| `.config/nvim/` | Keymaps, options, Oil and bufferline on top of LazyVim, with noice, notifications, flash, neo-tree and other extras turned off. `Tab` accepts completions, with no preview text or trailing-space markers. JavaScript, TypeScript and GLSL language support |
-| `.config/hypr/bindings.lua` | Mac-style tiling on Alt |
+| `.config/nvim/` | Keymaps, options, Oil and bufferline on top of LazyVim, with noice, notifications, flash, neo-tree and other extras turned off. `Tab` accepts completions, with no preview text or trailing-space markers. JavaScript, TypeScript and GLSL language support. Markdown rendered with markview, with faint shading that follows the Omarchy theme |
+| `.config/hypr/bindings.lua` | Mac-style tiling on Alt. Super+Backspace no longer toggles transparency |
 | `.config/hypr/input.lua` | Mouse acceleration off (default speed), pointer stays visible and never warps |
 | `.config/hypr/monitors.lua` | Monitor mode |
 | `.local/bin/nightlight-schedule` | Night light (4000K) from sunset to sunrise in London. Writes `hyprsunset.conf` |
