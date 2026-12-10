@@ -1,5 +1,5 @@
 -- Parts of LazyVim I don't want. Delete a line to get one back.
--- The opening screen, indent guides and mini.pairs are deliberately kept.
+-- Indent guides and mini.pairs are deliberately kept.
 return {
   { "folke/noice.nvim", enabled = false },
   { "folke/flash.nvim", enabled = false },
@@ -22,6 +22,7 @@ return {
   {
     "folke/snacks.nvim",
     opts = {
+      dashboard = { enabled = false }, -- use Neovim's own intro screen
       notifier = { enabled = false },
       words = { enabled = false },
       explorer = { enabled = false },
