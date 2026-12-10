@@ -14,6 +14,10 @@ name = "terminal"
 # for dark text on the accent - same colors as status-left's "#[fg=black,bg=blue]"
 panel_bg = "reset"
 surface_dim = "black"
+# Subtle highlight for the selected space and agent (Jade Horse selection colour).
+# The terminal theme's default is much brighter
+active_row_bg = "#2b5147"
+selection_bg = "#2b5147"
 
 [terminal]
 default_shell = "/usr/bin/zsh"
