@@ -1,0 +1,25 @@
+#!/bin/bash
+# herdr theme-set hook: points herdr's highlight for the selected space and
+# agent (active_row_bg and selection_bg in ~/.config/herdr/config.toml) at the
+# new theme's `selection` color, then reloads the running herdr server.
+# $1 holds the theme name (unused).
+#
+# It never fails a theme switch: if anything is missing, it exits 0.
+
+set -u
+
+COLORS=$HOME/.local/state/omarchy/current/theme/colors.toml
+CONFIG=$HOME/.config/herdr/config.toml
+
+[[ -f $COLORS && -f $CONFIG ]] || exit 0
+
+selection=$(sed -nE 's/^selection[[:space:]]*=[[:space:]]*"(#[0-9A-Fa-f]{6})".*/\1/p' "$COLORS" | head -n1)
+[[ -n $selection ]] || exit 0
+
+sed -i -E \
+  -e "s/^(active_row_bg[[:space:]]*=[[:space:]]*)\"[^\"]*\"/\1\"$selection\"/" \
+  -e "s/^(selection_bg[[:space:]]*=[[:space:]]*)\"[^\"]*\"/\1\"$selection\"/" \
+  "$CONFIG"
+
+command -v herdr >/dev/null && herdr server reload-config >/dev/null 2>&1
+exit 0

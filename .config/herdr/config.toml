@@ -14,10 +14,11 @@ name = "terminal"
 # for dark text on the accent - same colors as status-left's "#[fg=black,bg=blue]"
 panel_bg = "reset"
 surface_dim = "black"
-# Subtle highlight for the selected space and agent (Jade Horse selection colour).
+# Subtle highlight for the selected space and agent: the current theme's `selection` colour,
+# rewritten on every theme change by ~/.config/omarchy/hooks/theme-set.d/60-herdr-selection.
 # The terminal theme's default is much brighter
-active_row_bg = "#2b5147"
-selection_bg = "#2b5147"
+active_row_bg = "#504945"
+selection_bg = "#504945"
 
 [terminal]
 default_shell = "/usr/bin/zsh"
