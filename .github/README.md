@@ -44,7 +44,7 @@ installing:
 
 7. Set the theme (it is not tracked here):
 
-       omarchy theme set Solitude
+       omarchy theme set "Jade Horse"
 
    This also generates the fzf colors, so run it even if the theme already
    looks right.
