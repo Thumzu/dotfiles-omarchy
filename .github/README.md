@@ -7,6 +7,12 @@ from Omarchy's defaults are tracked.
 
 ## Restore on a fresh install
 
+Choose the **English (US) Dvorak** keyboard in the Omarchy installer. The layout
+is a system setting in `/etc/vconsole.conf`, not a dotfile. To change it after
+installing:
+
+    sudo localectl set-x11-keymap us pc105 dvorak
+
 1. Install the packages:
 
        omarchy pkg add ghostty omarchy-zsh yadm yazi
@@ -38,7 +44,7 @@ from Omarchy's defaults are tracked.
 
 7. Set the theme (it is not tracked here):
 
-       omarchy theme set "Jade Horse"
+       omarchy theme set Solitude
 
    This also generates the fzf colors, so run it even if the theme already
    looks right.
@@ -64,6 +70,19 @@ from Omarchy's defaults are tracked.
        systemctl --user daemon-reload
        systemctl --user enable nightlight-schedule.timer
 
+11. Install the themed new tab page
+    ([omarchy-newtab](https://github.com/Thumzu/omarchy-newtab)). Its
+    `install.sh` adds the template and theme hook, so they are not tracked here:
+
+        git clone git@github.com:Thumzu/omarchy-newtab.git ~/dev/omarchy-newtab
+        ~/dev/omarchy-newtab/install.sh
+
+    Then in Chrome open `chrome://extensions`, turn on Developer mode, click
+    **Load unpacked** and choose `~/dev/omarchy-newtab/extension`.
+
+12. Set the weather location for the bar with `omarchy weather location`. It
+    is stored in `~/.local/state`, which yadm does not track.
+
 ## Check on new hardware
 
 - `.config/hypr/monitors.lua` sets `DP-3` to 3840x2160 at 160Hz. Run
@@ -84,6 +103,8 @@ from Omarchy's defaults are tracked.
 | `.config/hypr/bindings.lua` | Mac-style tiling on Alt. Super+Backspace no longer toggles transparency |
 | `.config/hypr/input.lua` | Mouse acceleration off (default speed), pointer stays visible and never warps |
 | `.config/hypr/monitors.lua` | Monitor mode |
+| `.config/hypr/workspace-wake-fix.lua` | Stops workspaces shifting up by one after sleep (the monitor disconnects during suspend). Loaded from `hyprland.lua`. Remove both once Omarchy fixes `monitor-workspaces.lua` |
+| `.config/omarchy/shell.json` | Opaque bar, 12-hour clock, world clocks (London, Dubai, Tokyo, Los Angeles, New York), hidden dock with Folio, Chrome, Ghostty, Omacalc and Omawrite pinned |
 | `.local/bin/nightlight-schedule` | Night light (4000K) from sunset to sunrise in London. Writes `hyprsunset.conf` |
 | `.config/systemd/user/nightlight-schedule.*` | Updates those times daily |
 | `.config/hypr/autostart.lua` | Updates them and starts night light at login |
