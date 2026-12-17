@@ -83,6 +83,19 @@ installing:
 12. Set the weather location for the bar with `omarchy weather location`. It
     is stored in `~/.local/state`, which yadm does not track.
 
+13. Set up the keyboard remap for the FL-eSports CMK75 (it reports itself as
+    "ROYUAN 2.4G Wireless Keyboard", USB ID `3151:4011`). My Lily58 does this in
+    its own firmware, so the remap only matches the CMK75:
+
+        omarchy pkg add keyd
+        sudo install -d /etc/keyd
+        sudo cp ~/.config/keyd/default.conf /etc/keyd/default.conf
+        sudo systemctl enable --now keyd
+
+    Caps Lock becomes Escape when tapped and Control when held, and Alt and Win
+    swap so the Alt position is Super (Command). After editing the file, run
+    `sudo keyd reload`.
+
 ## Check on new hardware
 
 - `.config/hypr/monitors.lua` sets `DP-3` to 3840x2160 at 160Hz. Run
@@ -104,6 +117,7 @@ installing:
 | `.config/hypr/input.lua` | Mouse acceleration off (default speed), pointer stays visible and never warps |
 | `.config/hypr/monitors.lua` | Monitor mode |
 | `.config/hypr/workspace-wake-fix.lua` | Stops workspaces shifting up by one after sleep (the monitor disconnects during suspend). Loaded from `hyprland.lua`. Remove both once Omarchy fixes `monitor-workspaces.lua` |
+| `.config/keyd/default.conf` | Copy of `/etc/keyd/default.conf` for the CMK75 keyboard (Caps Lock tap Escape / hold Control, Alt and Win swapped). keyd reads `/etc`, so copy it there |
 | `.config/omarchy/shell.json` | Opaque bar, 12-hour clock, world clocks (London, Dubai, Tokyo, Los Angeles, New York), hidden dock with Folio, Chrome, Ghostty, Omacalc and Omawrite pinned |
 | `.local/bin/nightlight-schedule` | Night light (4000K) from sunset to sunrise in London. Writes `hyprsunset.conf` |
 | `.config/systemd/user/nightlight-schedule.*` | Updates those times daily |
